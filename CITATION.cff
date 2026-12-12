@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you reference this work, please cite the metadata below."
+title: "A-iB: Looking-Glass Prologue"
+type: software
+authors:
+  - alias: "ma555ter"
+abstract: "Conceptual prologue sealed behind the Looking-Glass pending formal release."
+license: MIT
+doi: "10.5281/zenodo.25090965"
