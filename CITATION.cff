@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this specification or verifier, please cite it as below."
+title: "A-iB: Non-Binary Disjunction-Cancellation Operator (!i)"
+version: 0.1.0
+date-released: 2026-12-11
+authors:
+  - family-names: Loginov
+    given-names: Sergey
+    orcid: "https://orcid.org"
+license: MIT
+repository-code: "https://github.com{repo}"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25090965
+  - type: doi
+    value: 10.5281/zenodo.25090964
